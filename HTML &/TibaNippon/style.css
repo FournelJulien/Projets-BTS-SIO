@@ -213,3 +213,33 @@ h2 a:hover {
 .pied {
     font-weight:bold;
 }
+
+.menu_deroulant {
+    background-color: rgb(252, 245, 224);
+    width: 85%;
+    max-width: 1200px;
+    border: black solid 2px;
+    padding: 20px;
+    margin: 20px auto;
+    border-radius: 2px;
+    box-shadow: 6px 6px 0px black;
+}
+.menu_deroulant summary {
+    display: flex;
+    align-items: center;
+    justify-content:space-between;
+    cursor: pointer;
+}
+.menu_deroulant summary::after {
+    content: "+";
+    font-size: 30px;
+    font-weight: bold;
+    color: black;
+}
+
+.menu_deroulant[open] summary::after {
+    content:"-";
+    font-size: 30px;
+    font-weight: bold;
+    color: black;
+}
