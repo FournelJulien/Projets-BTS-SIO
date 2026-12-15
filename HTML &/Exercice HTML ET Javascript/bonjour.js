@@ -1,3 +1,8 @@
-let prenom = prompt("Quel est ton prénom ?");
-let ville = prompt("Dans quelle ville habites-tu?");
-console.log(`Bonjour ${prenom}, tu habites à ${ville}.`);
+let note = Number(prompt("Ta note sur 20 ? "));
+
+if (note < 10) {
+    console.log("Non admis");
+} else {
+    (note > 10)
+    console.log("Admis")
+}
