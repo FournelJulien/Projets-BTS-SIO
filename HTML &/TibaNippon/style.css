@@ -233,6 +233,9 @@ h2 a:hover {
     top: 0;
     z-index: 0;
 }
+.mission:last-child::before {
+    display:none;
+}
 .menu_deroulant p {
     margin: 7px 0 0 0;
 }
@@ -289,4 +292,60 @@ h2 a:hover {
 
 }
 
+.conseil_koi {
+    display:flex;
+    align-items: center;
+    gap: 20px;
+}
 
+.conseil_koi img  {
+    max-width: 150px;
+    height: auto;
+}
+
+.conseil_koi p {
+    background-color: white;
+    border-radius: 20px;
+    border:2px solid black;
+    padding: 15px;
+    position: relative;
+    z-index: 1;
+}
+
+.conseil_koi p::before {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 0;
+    border-right: 15px solid black;
+    border-top: 10px solid transparent;
+    border-bottom: 10px solid transparent;
+    left: -15px;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 0;
+}
+
+.conseil_koi p::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 0;
+    border-right: 13px solid white;
+    border-top: 8px solid transparent;
+    border-bottom: 8px solid transparent;
+    left: -11px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.objectifs_mission {
+    display:flex;
+    flex-direction: column;
+    background-color: beige;
+    border: 2px solid black;
+    padding: 20px;
+    gap: 10px;
+    margin-top: 20px;
+    accent-color: maroon;
+}
