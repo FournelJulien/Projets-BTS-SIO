@@ -2,7 +2,7 @@
 h1 img { 
 
     max-width: 100%;
-    width: 70%;
+    width: 60%;
     height: auto;
     object-fit: contain;
     display:flex;
@@ -221,6 +221,20 @@ h2 a:hover {
     width: 85%;
     max-width: 1200px;
     margin: 20px auto;
+    position: relative;
+}
+.mission::before {
+    content:"";
+    height: calc(100% + 20px);
+    width: 4px;
+    background-color: rgb(225, 245, 224);
+    position: absolute;
+    left: 28px;
+    top: 0;
+    z-index: 0;
+}
+.menu_deroulant p {
+    margin: 7px 0 0 0;
 }
 .kanji {
     width: 60px;
@@ -231,9 +245,23 @@ h2 a:hover {
     justify-content: center;
     align-items: center;
     color:rgb(139, 0, 58);
-    font-size: 30px;
+    font-size: 40px;
     font-weight: bold;
     flex-shrink: 0;
+    z-index: 1;
+}
+.titre_mission span.numero_mission {
+    color: rgba(230, 130, 1, 0.993);
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+.titre_mission h2 {
+    margin: 5px 0 0 0;
+}
+.titre_mission .icone {
+    font-size: 28px;
+    margin-right: 10px;
 }
 .menu_deroulant {
     background-color: rgb(252, 245, 224);
@@ -251,13 +279,14 @@ h2 a:hover {
 }
 .menu_deroulant summary::after {
     content: "+";
-    font-size: 30px;
+    font-size: 40px;
     font-weight: bold;
     color: black;
 }
 
 .menu_deroulant[open] summary::after {
-    content:"-";
+    content:"−";
+
 }
 
 
