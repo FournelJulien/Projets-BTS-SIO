@@ -126,7 +126,7 @@ h2 a:hover {
 
 }
 
-
+/* diaporama de la page mes voyages*/
 .diaporama {
     
     position:relative;
@@ -213,16 +213,35 @@ h2 a:hover {
 .pied {
     font-weight:bold;
 }
-
-.menu_deroulant {
-    background-color: rgb(252, 245, 224);
+/* Page préparer son voyage*/
+.mission {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
     width: 85%;
     max-width: 1200px;
+    margin: 20px auto;
+}
+.kanji {
+    width: 60px;
+    height: 60px;
+    background-color: rgb(225, 245, 224);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color:rgb(139, 0, 58);
+    font-size: 30px;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+.menu_deroulant {
+    background-color: rgb(252, 245, 224);
     border: black solid 2px;
     padding: 20px;
-    margin: 20px auto;
     border-radius: 2px;
     box-shadow: 6px 6px 0px black;
+    flex: 1;
 }
 .menu_deroulant summary {
     display: flex;
@@ -239,7 +258,6 @@ h2 a:hover {
 
 .menu_deroulant[open] summary::after {
     content:"-";
-    font-size: 30px;
-    font-weight: bold;
-    color: black;
 }
+
+
